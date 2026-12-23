@@ -1,0 +1,2 @@
+/* Home page uses the shared design system defined in src/styles.css. */
+:host { display: block; }

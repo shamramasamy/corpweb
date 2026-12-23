@@ -1,0 +1,65 @@
+.nav-wrap{position:fixed;z-index:1000;top:0;left:0;width:100%;padding:20px 0;transition:all .3s}.nav-wrap.is-scrolled{padding:11px 0;background:color-mix(in srgb,var(--bg) 84%,transparent);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--text)}.brand-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:linear-gradient(140deg,#38bdf8,#7658ee);font-size:21px;font-weight:800;color:white;box-shadow:0 7px 24px #477bdf44}.brand-mark span{color:#c4b5fd}.brand-name{font-size:12px;letter-spacing:2px;font-weight:800}.brand-name span{color:var(--muted);font-weight:500}.nav-links{display:flex;align-items:center;gap:30px}.nav-links>a:not(.nav-cta){font-size:12px;font-weight:700;color:var(--muted);text-decoration:none;transition:.2s}.nav-links>a:not(.nav-cta):hover{color:var(--accent)}.nav-cta{padding:11px 17px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--text);font-size:12px;font-weight:800;transition:.25s}.nav-cta span{color:var(--accent);margin-left:7px}.nav-cta:hover{background:var(--accent);color:white;border-color:var(--accent);transform:translateY(-2px)}.theme-toggle{width:36px;height:36px;border-radius:11px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:19px;cursor:pointer}.menu-toggle{display:none}
+@media(max-width:760px){.nav-wrap{padding:14px 0}.menu-toggle{display:flex;flex-direction:column;gap:5px;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px}.menu-toggle span{width:19px;height:2px;background:var(--text)}.nav-links{display:none;position:absolute;top:65px;left:4%;width:92%;padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--surface-solid);box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:18px}.nav-links.open{display:flex}.theme-toggle{align-self:flex-start}}
+
+/* BB-8 Theme Toggle - Portfolio Integration */
+
+.bb8-toggle {
+  --toggle-size: 10px;
+  --toggle-width: 10.625em;
+  --toggle-height: 5.625em;
+  --bb8-diameter: 4.375em;
+
+  display: inline-flex;
+  flex-shrink: 0;
+  vertical-align: middle;
+  margin: 0;
+  cursor: pointer;
+  transform: scale(0.85);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+.bb8-toggle:hover {
+  transform: scale(0.92);
+}
+
+.bb8-toggle:focus-within {
+  outline: 2px solid var(--accent, #de7d2f);
+  outline-offset: 5px;
+  border-radius: 999px;
+}
+
+.bb8-toggle__checkbox:focus-visible
+  + .bb8-toggle__container {
+  outline: 2px solid #de7d2f;
+  outline-offset: 4px;
+}
+
+/* Keep the toggle aligned inside the navbar */
+nav .bb8-toggle,
+.navbar .bb8-toggle,
+.header .bb8-toggle {
+  margin: 0;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .bb8-toggle {
+    --toggle-size: 8px;
+    transform: scale(0.8);
+  }
+
+  .bb8-toggle:hover {
+    transform: scale(0.85);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bb8-toggle,
+  .bb8-toggle *,
+  .bb8-toggle *::before,
+  .bb8-toggle *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+} 

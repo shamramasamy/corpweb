@@ -1,0 +1,5 @@
+<div class="scroll-progress" [style.width.%]="progress()"></div>
+<app-navbar />
+<main><router-outlet /></main>
+<app-footer />
+<button class="back-top" [class.visible]="showTop()" type="button" aria-label="Back to top" (click)="backToTop()">↑</button>

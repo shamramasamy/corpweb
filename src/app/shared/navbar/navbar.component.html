@@ -1,0 +1,55 @@
+<header class="nav-wrap" [ngClass]="{'is-scrolled':scrolled()}">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="#home" (click)="closeMenu()" aria-label="Sham Sundar home"><span class="brand-mark">S<span>.</span></span><span class="brand-name">SHAM<span> SUNDAR</span></span></a>
+    <button class="menu-toggle" type="button" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen()" aria-label="Toggle navigation"><span></span><span></span></button>
+    <div class="nav-links" [class.open]="menuOpen()">
+      <a href="#about" (click)="closeMenu()">About</a><a href="#skills" (click)="closeMenu()">Skills</a><a href="#experience" (click)="closeMenu()">Experience</a><a href="#projects" (click)="closeMenu()">Projects</a><a href="#contact" (click)="closeMenu()">Contact</a>
+      <!-- <button class="theme-toggle" type="button" (click)="theme.toggle()" [attr.aria-label]="theme.isLight() ? 'Switch to dark mode' : 'Switch to light mode'"><span>{{theme.isLight() ? '☾' : '☼'}}</span></button> -->
+      <label class="bb8-toggle"
+       [attr.aria-label]="theme.isLight() ? 'Switch to dark mode' : 'Switch to light mode'"
+       title="Toggle website theme">
+
+  <input
+    class="bb8-toggle__checkbox"
+    type="checkbox"
+    [checked]="!theme.isLight()"
+    (change)="theme.toggle()"
+  >
+
+  <div class="bb8-toggle__container">
+    <div class="bb8-toggle__scenery">
+      <div class="bb8-toggle__star"></div>
+      <div class="bb8-toggle__star"></div>
+      <div class="bb8-toggle__star"></div>
+      <div class="bb8-toggle__star"></div>
+      <div class="bb8-toggle__star"></div>
+      <div class="bb8-toggle__star"></div>
+      <div class="bb8-toggle__star"></div>
+      <div class="tatto-1"></div>
+      <div class="tatto-2"></div>
+      <div class="gomrassen"></div>
+      <div class="hermes"></div>
+      <div class="chenini"></div>
+      <div class="bb8-toggle__cloud"></div>
+      <div class="bb8-toggle__cloud"></div>
+      <div class="bb8-toggle__cloud"></div>
+    </div>
+
+    <div class="bb8">
+      <div class="bb8__head-container">
+        <div class="bb8__antenna"></div>
+        <div class="bb8__antenna"></div>
+        <div class="bb8__head"></div>
+      </div>
+      <div class="bb8__body"></div>
+    </div>
+
+    <div class="artificial__hidden">
+      <div class="bb8__shadow"></div>
+    </div>
+  </div>
+</label>
+      <a class="nav-cta" href="#contact" (click)="closeMenu()">Let's talk <span>↗</span></a>
+    </div>
+  </nav>
+</header>
